@@ -7,4 +7,4 @@ jobs:
   build:
     uses: astronlabltd/devops-pkg/.github/workflows/build.yml@db17ac80b7b733db8c9181f73e6587d70231564b # v1
     with:
-      runner: '["self-hosted","app-factory"]'
+      runner: '["ubuntu-24.04"]'
