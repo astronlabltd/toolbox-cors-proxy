@@ -5,6 +5,7 @@ permissions:
 
 jobs:
   build:
-    uses: astronlabltd/devops-pkg/.github/workflows/build.yml@db17ac80b7b733db8c9181f73e6587d70231564b # v1
+    uses: astronlabltd/devops-pkg/.github/workflows/build.yml@d4f395346316f1e3e306549da0048a5c504cb5ea # v1
     with:
       runner: '["ubuntu-24.04"]'
+      upload-artifact: false # checks only; nothing downstream uses the build
